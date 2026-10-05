@@ -6,7 +6,7 @@
 
 💬 Previously worked at Amazon Web Services as a Software Development Engineer Intern
 
-📫 Reach out at nitinvunnam06@gmail.com
+📫 Feel free to reach out at nitinvunnam06@gmail.com :)
 
 <!--
 **nitinvunnam/nitinvunnam** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
